@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "1029847514383",
+    "project_id": "wine-project-bb5c6",
+    "storage_bucket": "wine-project-bb5c6.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1029847514383:android:ad63c9a55d6b31e961d27a",
+        "android_client_info": {
+          "package_name": "com.example.user_app"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "1029847514383-6n5cp8c7ae75fr96ur21id26p073mi5o.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.user_app",
+            "certificate_hash": "a2d38d81f8d47646694d6ce4cb8f8d3edb921dd8"
+          }
+        },
+        {
+          "client_id": "1029847514383-o5e1e0g2c0f0upjbipp2174on5kt3j2k.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyATJGa-mXF5_Gf_QgaqghRJWMcmBIdXFOg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "1029847514383-o5e1e0g2c0f0upjbipp2174on5kt3j2k.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
